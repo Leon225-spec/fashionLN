@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FashionLN</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" xintegrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        :root {
+            --charcoal: #1A1A1A;
+            --gray-500: #6B6B6B;
+            --gray-300: #D1D1D1;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: white;
+            color: var(--charcoal);
+        }
+        .poppins {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white text-[#1A1A1A]">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 bg-white border-b border-[#D1D1D1] py-4 shadow-sm">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold poppins uppercase tracking-wide">FashionLN</a>
+            <nav class="hidden md:flex space-x-8 text-sm font-semibold poppins">
+                <a href="#" class="text-[#1A1A1A] hover:text-[#6B6B6B] transition-colors">Outfits</a>
+                <a href="#" class="text-[#1A1A1A] hover:text-[#6B6B6B] transition-colors">Style</a>
+                <a href="#" class="text-[#1A1A1A] hover:text-[#6B6B6B] transition-colors">News</a>
+                <a href="#" class="text-[#1A1A1A] hover:text-[#6B6B6B] transition-colors">Trends</a>
+                <a href="#" class="text-[#1A1A1A] hover:text-[#6B6B6B] transition-colors">Footwear</a>
+            </nav>
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="#" class="text-xl text-[#1A1A1A] hover:text-[#6B6B6B]"><i class="fas fa-search"></i></a>
+                <a href="#" class="px-4 py-2 text-sm font-bold poppins rounded-full border-2 border-current hover:bg-[#D1D1D1] transition-colors">Join</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="menu-toggle" class="md:hidden text-2xl text-[#1A1A1A]">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu (Hidden by default) -->
+    <div id="mobile-menu" class="hidden fixed inset-0 z-40 bg-white p-6 md:hidden">
+        <div class="flex justify-between items-center mb-6">
+            <span class="text-2xl font-bold poppins uppercase">FashionLN</span>
+            <button id="close-menu" class="text-2xl"><i class="fas fa-times"></i></button>
+        </div>
+        <nav class="flex flex-col space-y-4 text-xl poppins font-bold">
+            <a href="#" class="text-[#1A1A1A] hover:text-[#6B6B6B]">Outfits</a>
+            <a href="#" class="text-[#1A1A1A] hover:text-[#6B6B6B]">Style</a>
+            <a href="#" class="text-[#1A1A1A] hover:text-[#6B6B6B]">News</a>
+            <a href="#" class="text-[#1A1A1A] hover:text-[#6B6B6B]">Trends</a>
+            <a href="#" class="text-[#1A1A1A] hover:text-[#6B6B6B]">Footwear</a>
+            <div class="flex items-center space-x-6 mt-4 pt-4 border-t border-[#D1D1D1]">
+                <a href="#" class="text-2xl"><i class="fas fa-search"></i></a>
+                <a href="#" class="px-4 py-2 text-base font-bold poppins rounded-full border-2 border-current hover:bg-[#D1D1D1] transition-colors">Join</a>
+            </div>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="bg-[#1A1A1A] text-white py-16 md:py-32">
+            <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-10">
+                <!-- Text Content -->
+                <div class="text-center md:text-left md:w-1/2 md:order-1">
+                    <h1 class="text-4xl md:text-6xl poppins font-bold uppercase tracking-tight mb-4">
+                        The Future of Sustainable Fashion
+                    </h1>
+                    <p class="text-base md:text-xl max-w-3xl mx-auto md:mx-0 mb-8 font-light leading-relaxed text-[#D1D1D1]">
+                        Discover how designers are blending vintage and futuristic elements to create a new aesthetic that redefines what it means to be stylish and sustainable.
+                    </p>
+                    <a href="#" class="text-lg font-bold poppins hover:underline">Read More &rarr;</a>
+                </div>
+                <!-- Image -->
+                <div class="relative w-full aspect-[4/3] md:aspect-[16/9] md:w-1/2 md:order-2 overflow-hidden rounded-xl shadow-lg">
+                    <img src="https://placehold.co/1200x800/6B6B6B/D1D1D1?text=Featured+Post+Image" alt="Cinematic hero image" class="object-cover w-full h-full rounded-xl transform transition-transform duration-500 hover:scale-105">
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Articles Section -->
+        <section class="py-16">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold poppins mb-10">Latest Articles</h2>
+                <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+                    <!-- Article Card 1 -->
+                    <a href="#" class="group block bg-white rounded-xl overflow-hidden transform transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                        <img src="https://placehold.co/600x400/D1D1D1/6B6B6B?text=Article+1" alt="Article image" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl md:text-2xl font-semibold poppins group-hover:underline mb-2">The Rise of Techwear</h3>
+                            <p class="text-sm md:text-base text-[#6B6B6B] leading-relaxed mb-4">Exploring the functional and futuristic style that's taking over urban landscapes...</p>
+                            <div class="text-xs text-[#6B6B6B] font-medium uppercase tracking-wide flex items-center gap-2">
+                                By Jane Doe | Nov 2, 2023 | <div class="flex items-center space-x-1"><i class="fas fa-comment"></i><span>5</span></div>
+                            </div>
+                        </div>
+                    </a>
+                    <!-- Article Card 2 -->
+                    <a href="#" class="group block bg-white rounded-xl overflow-hidden transform transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                        <img src="https://placehold.co/600x400/D1D1D1/6B6B6B?text=Article+2" alt="Article image" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl md:text-2xl font-semibold poppins group-hover:underline mb-2">Vintage Finds You Need Now</h3>
+                            <p class="text-sm md:text-base text-[#6B6B6B] leading-relaxed mb-4">Our guide to scouring local thrift stores for hidden gems...</p>
+                            <div class="text-xs text-[#6B6B6B] font-medium uppercase tracking-wide flex items-center gap-2">
+                                By John Smith | Oct 28, 2023 | <div class="flex items-center space-x-1"><i class="fas fa-comment"></i><span>12</span></div>
+                            </div>
+                        </div>
+                    </a>
+                    <!-- Article Card 3 -->
+                    <a href="#" class="group block bg-white rounded-xl overflow-hidden transform transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                        <img src="https://placehold.co/600x400/D1D1D1/6B6B6B?text=Article+3" alt="Article image" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl md:text-2xl font-semibold poppins group-hover:underline mb-2">Minimalism: Less is More</h3>
+                            <p class="text-sm md:text-base text-[#6B6B6B] leading-relaxed mb-4">How to build a capsule wardrobe that's both chic and effortless...</p>
+                            <div class="text-xs text-[#6B6B6B] font-medium uppercase tracking-wide flex items-center gap-2">
+                                By Alex Ray | Oct 25, 2023 | <div class="flex items-center space-x-1"><i class="fas fa-comment"></i><span>8</span></div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trends Section -->
+        <section class="bg-[#1A1A1A] text-white py-16">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold poppins mb-8">Current Trends</h2>
+                <div class="flex flex-wrap justify-center gap-3">
+                    <button class="bg-[#D1D1D1] text-[#1A1A1A] rounded-full px-5 py-2 text-sm font-semibold hover:bg-white transition-colors">Sneakers</button>
+                    <button class="bg-[#D1D1D1] text-[#1A1A1A] rounded-full px-5 py-2 text-sm font-semibold hover:bg-white transition-colors">Streetwear</button>
+                    <button class="bg-[#D1D1D1] text-[#1A1A1A] rounded-full px-5 py-2 text-sm font-semibold hover:bg-white transition-colors">Luxury</button>
+                    <button class="bg-[#D1D1D1] text-[#1A1A1A] rounded-full px-5 py-2 text-sm font-semibold hover:bg-white transition-colors">Minimalist</button>
+                    <button class="bg-[#D1D1D1] text-[#1A1A1A] rounded-full px-5 py-2 text-sm font-semibold hover:bg-white transition-colors">Sustainable</button>
+                    <button class="bg-[#D1D1D1] text-[#1A1A1A] rounded-full px-5 py-2 text-sm font-semibold hover:bg-white transition-colors">Vintage</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Style Tips Section -->
+        <section class="py-16">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold poppins mb-10">Style Tips & Guides</h2>
+                <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+                    <!-- Tip Card 1 -->
+                    <a href="#" class="group block bg-white rounded-xl overflow-hidden transform transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                        <img src="https://placehold.co/600x400/D1D1D1/6B6B6B?text=Style+Tip+1" alt="Style tip image" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl md:text-2xl font-semibold poppins group-hover:underline mb-2 flex items-center"><i class="fas fa-layer-group text-xl mr-3 text-[#6B6B6B]"></i>Top 5 Ways to Layer</h3>
+                            <p class="text-sm md:text-base text-[#6B6B6B] leading-relaxed mb-4">Learn how to master layering for any season with these essential tips from our fashion experts.</p>
+                            <div class="text-xs text-[#6B6B6B] font-medium uppercase tracking-wide">
+                                By Sara Jones | Oct 18, 2023
+                            </div>
+                        </div>
+                    </a>
+                    <!-- Tip Card 2 -->
+                    <a href="#" class="group block bg-white rounded-xl overflow-hidden transform transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                        <img src="https://placehold.co/600x400/D1D1D1/6B6B6B?text=Style+Tip+2" alt="Style tip image" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl md:text-2xl font-semibold poppins group-hover:underline mb-2 flex items-center"><i class="fas fa-palette text-xl mr-3 text-[#6B6B6B]"></i>How to Choose a Color Palette</h3>
+                            <p class="text-sm md:text-base text-[#6B6B6B] leading-relaxed mb-4">A simple guide to picking the perfect colors for your wardrobe, ensuring every piece works together.</p>
+                            <div class="text-xs text-[#6B6B6B] font-medium uppercase tracking-wide">
+                                By Michael Chen | Oct 15, 2023
+                            </div>
+                        </div>
+                    </a>
+                    <!-- Tip Card 3 -->
+                    <a href="#" class="group block bg-white rounded-xl overflow-hidden transform transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                        <img src="https://placehold.co/600x400/D1D1D1/6B6B6B?text=Style+Tip+3" alt="Style tip image" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl md:text-2xl font-semibold poppins group-hover:underline mb-2 flex items-center"><i class="fas fa-ruler-combined text-xl mr-3 text-[#6B6B6B]"></i>Dressing for Your Body Type</h3>
+                            <p class="text-sm md:text-base text-[#6B6B6B] leading-relaxed mb-4">Expert tips for finding the most flattering fits and silhouettes that will boost your confidence.</p>
+                            <div class="text-xs text-[#6B6B6B] font-medium uppercase tracking-wide">
+                                By Emily White | Oct 12, 2023
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Outfit Inspiration Section -->
+        <section class="py-16">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold poppins mb-10">Outfit Inspiration</h2>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div class="relative group aspect-[2/3] overflow-hidden rounded-lg">
+                        <img src="https://placehold.co/400x600/D1D1D1/6B6B6B?text=Outfit+1" alt="Outfit 1" class="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="relative group aspect-[2/3] overflow-hidden rounded-lg">
+                        <img src="https://placehold.co/400x600/6B6B6B/D1D1D1?text=Outfit+2" alt="Outfit 2" class="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="relative group aspect-[2/3] overflow-hidden rounded-lg">
+                        <img src="https://placehold.co/400x600/D1D1D1/6B6B6B?text=Outfit+3" alt="Outfit 3" class="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="relative group aspect-[2/3] overflow-hidden rounded-lg">
+                        <img src="https://placehold.co/400x600/6B6B6B/D1D1D1?text=Outfit+4" alt="Outfit 4" class="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="relative group aspect-[2/3] overflow-hidden rounded-lg">
+                        <img src="https://placehold.co/400x600/D1D1D1/6B6B6B?text=Outfit+5" alt="Outfit 5" class="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="relative group aspect-[2/3] overflow-hidden rounded-lg">
+                        <img src="https://placehold.co/400x600/6B6B6B/D1D1D1?text=Outfit+6" alt="Outfit 6" class="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="relative group aspect-[2/3] overflow-hidden rounded-lg">
+                        <img src="https://placehold.co/400x600/D1D1D1/6B6B6B?text=Outfit+7" alt="Outfit 7" class="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="relative group aspect-[2/3] overflow-hidden rounded-lg">
+                        <img src="https://placehold.co/400x600/6B6B6B/D1D1D1?text=Outfit+8" alt="Outfit 8" class="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="bg-[#1A1A1A] text-white py-20 text-center">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-5xl poppins font-bold mb-4">Stay Ahead of the Trends</h2>
+                <p class="text-base md:text-lg text-[#D1D1D1] mb-8 max-w-2xl mx-auto">
+                    Get exclusive articles, outfit inspiration, and trend reports delivered to your inbox.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <input type="email" placeholder="Enter your email address" class="w-full sm:w-80 px-4 py-3 rounded-lg bg-white text-[#1A1A1A] placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-white">
+                    <button class="w-full sm:w-auto px-6 py-3 bg-white text-[#1A1A1A] rounded-lg font-bold poppins transition-colors duration-300 hover:bg-[#D1D1D1]">Subscribe</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Authors Section -->
+        <section class="py-16">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold poppins mb-10">Featured Authors</h2>
+                <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+                    <!-- Author Card 1 -->
+                    <div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-sm transform transition-all duration-300 hover:shadow-xl">
+                        <img src="https://placehold.co/120x120/D1D1D1/6B6B6B?text=Avatar+1" alt="Author avatar" class="w-32 h-32 rounded-full mb-4 object-cover">
+                        <h3 class="text-xl font-bold poppins mb-1">Jamie Oliver</h3>
+                        <p class="text-sm text-[#6B6B6B] leading-relaxed mb-3">Minimalist designer and style consultant with a passion for sustainable fashion.</p>
+                        <div class="text-xs text-[#6B6B6B] uppercase font-medium">Authored 12 articles</div>
+                    </div>
+                    <!-- Author Card 2 -->
+                    <div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-sm transform transition-all duration-300 hover:shadow-xl">
+                        <img src="https://placehold.co/120x120/D1D1D1/6B6B6B?text=Avatar+2" alt="Author avatar" class="w-32 h-32 rounded-full mb-4 object-cover">
+                        <h3 class="text-xl font-bold poppins mb-1">Sophia Garcia</h3>
+                        <p class="text-sm text-[#6B6B6B] leading-relaxed mb-3">A trend forecaster who specializes in street style and urban fashion photography.</p>
+                        <div class="text-xs text-[#6B6B6B] uppercase font-medium">Authored 8 articles</div>
+                    </div>
+                    <!-- Author Card 3 -->
+                    <div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-sm transform transition-all duration-300 hover:shadow-xl">
+                        <img src="https://placehold.co/120x120/D1D1D1/6B6B6B?text=Avatar+3" alt="Author avatar" class="w-32 h-32 rounded-full mb-4 object-cover">
+                        <h3 class="text-xl font-bold poppins mb-1">Leo Williams</h3>
+                        <p class="text-sm text-[#6B6B6B] leading-relaxed mb-3">A seasoned stylist and fashion historian with a deep knowledge of vintage design.</p>
+                        <div class="text-xs text-[#6B6B6B] uppercase font-medium">Authored 15 articles</div>
+                    </div>
+                    <!-- Author Card 4 -->
+                    <div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-sm transform transition-all duration-300 hover:shadow-xl">
+                        <img src="https://placehold.co/120x120/D1D1D1/6B6B6B?text=Avatar+4" alt="Author avatar" class="w-32 h-32 rounded-full mb-4 object-cover">
+                        <h3 class="text-xl font-bold poppins mb-1">Chloe Miller</h3>
+                        <p class="text-sm text-[#6B6B6B] leading-relaxed mb-3">Our resident expert on all things footwear, from sneakers to high heels.</p>
+                        <div class="text-xs text-[#6B6B6B] uppercase font-medium">Authored 6 articles</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#1A1A1A] text-white py-12">
+        <div class="container mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="col-span-1">
+                <h3 class="font-bold poppins text-lg mb-4">FashionLN</h3>
+                <p class="text-sm text-[#D1D1D1]">A community-driven fashion hub for enthusiasts, designers, and trendsetters.</p>
+            </div>
+            <div class="col-span-1">
+                <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+                <ul class="space-y-2 text-[#D1D1D1] text-sm">
+                    <li><a href="#" class="hover:underline">About Us</a></li>
+                    <li><a href="#" class="hover:underline">Contact</a></li>
+                    <li><a href="#" class="hover:underline">Terms of Service</a></li>
+                    <li><a href="#" class="hover:underline">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="col-span-1">
+                <h3 class="font-bold text-lg mb-4">Follow Us</h3>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-2xl text-[#D1D1D1] hover:text-white transition-colors"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-2xl text-[#D1D1D1] hover:text-white transition-colors"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-2xl text-[#D1D1D1] hover:text-white transition-colors"><i class="fab fa-pinterest"></i></a>
+                    <a href="#" class="text-2xl text-[#D1D1D1] hover:text-white transition-colors"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="col-span-1">
+                <h3 class="font-bold text-lg mb-4">Newsletter</h3>
+                <p class="text-sm text-[#D1D1D1] mb-4">Stay updated with our latest articles and trends.</p>
+                <input type="email" placeholder="Your email" class="w-full px-4 py-2 rounded-lg bg-white text-[#1A1A1A] placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-white">
+                <button class="mt-2 w-full px-4 py-2 bg-white text-[#1A1A1A] rounded-lg font-bold poppins transition-colors duration-300 hover:bg-[#D1D1D1]">Subscribe</button>
+            </div>
+        </div>
+        <div class="text-center text-sm text-[#D1D1D1] mt-12 border-t border-[#6B6B6B] pt-8">
+            &copy; 2023 FashionLN. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for mobile menu toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeMenu = document.getElementById('close-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.remove('hidden');
+        });
+
+        closeMenu.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+        });
+    </script>
+</body>
+</html>
